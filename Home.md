@@ -1,6 +1,6 @@
 # User Guide
 
-## To use the api from Get_Request branch use the following request:
+## To use the api from Get_Request branch use the following:
 
 HTTP:POST
 
@@ -18,7 +18,7 @@ Body:
 
 fileType accepts json or xml. This field is enum and can accept only those values!
 
-## To use the api from Post_Request branch use the following request:
+## To use the api from Post_Request branch use the following:
 
 This version of the application gives you the option to set the maximum results of the fetched issues and from which index you'd like to start. The fields that have to be updated are startAt and maximumResults. The default values are startAt=0 and maximumResults=50.
 
