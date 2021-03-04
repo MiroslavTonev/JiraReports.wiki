@@ -1,6 +1,6 @@
 # User Guide
 
-## To use the api from Get# _Request branch use the following request:
+## To use the api from Get_Request branch use the following request:
 
 HTTP:POST
 
