@@ -18,7 +18,7 @@ Body:
 
 **Update the values in the body according to your requirements.**
 
-fileType accepts json or xml. This field is enum and can accept only those values
+fileType accepts json or xml. This field is enum and can accept only those values!
 
 ## To use the api from Get# _Request branch use the following request:
 
@@ -36,4 +36,4 @@ Body:
 
 **Update the values in the body according to your requirements.**
 
-fileType accepts json or xml. This field is enum and can accept only those values
+fileType accepts json or xml. This field is enum and can accept only those values!
