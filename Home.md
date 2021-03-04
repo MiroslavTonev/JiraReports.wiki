@@ -1,6 +1,6 @@
 # User Guide
 
-## Get the default maximum count of the issues:
+## Get the issues by using default maximum count of the results:
 
 HTTP:POST http://localhost:8080/getIssuesDefaultCount
 
@@ -42,7 +42,7 @@ Body:
 fileType accepts json or xml. This fields are enum and can accept only those values!
 
 
-# Test the default behavior of Jira Rest Api
+## Test the default behavior of Jira Rest Api
 To test the Jira Rest Api response without using the current application use the following request
 
 HTTP:GET https://jira.atlassian.com/rest/api/2/search?jql=issuetype%20IN%20(Bug,%20Documentation,%20Enhancement)%20AND%20UPDATED%20%3E%20startOfWeek()
