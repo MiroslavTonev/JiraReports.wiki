@@ -16,7 +16,7 @@ Body:
 
 **Update the values in the body according to your requirements.**
 
-fileType accepts json or xml. This field is enum and can accept only those values!
+fileType accepts json or xml. This fields are enum and can accept only those values!
 
 ## To use the api from Post_Request branch use the following:
 
@@ -38,4 +38,4 @@ Body:
 
 **Update the values in the body according to your requirements.**
 
-fileType accepts json or xml. This field is enum and can accept only those values!
+fileType accepts json or xml. This fields are enum and can accept only those values!
