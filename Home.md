@@ -40,3 +40,9 @@ Body:
 **Update the values in the body according to your requirements.**
 
 fileType accepts json or xml. This fields are enum and can accept only those values!
+
+
+# Test the default behavior of Jira Rest Api
+To test the Jira Rest Api response without using the current application use the following request
+
+HTTP:GET https://jira.atlassian.com/rest/api/2/search?jql=issuetype%20IN%20(Bug,%20Documentation,%20Enhancement)%20AND%20UPDATED%20%3E%20startOfWeek()
